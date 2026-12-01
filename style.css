@@ -27,6 +27,10 @@
             text-decoration: none;
         }
 
+        [hidden] {
+            display: none !important;
+        }
+
         .container {
             width: min(1120px, 92%);
             margin: 0 auto;
@@ -110,7 +114,7 @@
                 linear-gradient(to right,
                     rgba(20, 12, 8, .72),
                     rgba(20, 12, 8, .45)),
-                url('./images/DSC_1935.jpg');
+                url('./images/hero.webp');
 
             background-size: cover;
             background-position: center;
@@ -217,7 +221,7 @@
                     rgba(0, 0, 0, .68) 0%,
                     rgba(0, 0, 0, .18) 40%,
                     rgba(0, 0, 0, .02) 100%),
-                url('./images/5D2219E9-5BB4-48B1-BF4F-B276B3F5A2C41111.PNG');
+                url('./images/5D2219E9-5BB4-48B1-BF4F-B276B3F5A2C41111.webp');
 
             background-size: cover;
             background-position: center;
@@ -422,6 +426,18 @@
             color: #fff8ef;
             text-align: center;
             font-size: 14px;
+        }
+
+        .footer-bar {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footer-line {
+            color: #efe0ca;
+            font-weight: 700;
         }
 
         .mobile-fixed-bar {

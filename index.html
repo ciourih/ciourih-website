@@ -8,7 +8,7 @@
   "@context": "https://schema.org",
   "@type": "Restaurant",
   "name": "秋日義式餐館",
-  "image": "https://ciourih-website.vercel.app/images/5D2219E9-5BB4-48B1-BF4F-B276B3F5A2C41111.PNG",
+  "image": "https://ciourih-website.vercel.app/images/og.jpg",
   "url": "https://ciourih-website.vercel.app/",
   "telephone": "0966860681",
   "servesCuisine": [
@@ -34,11 +34,12 @@
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": [
         "Monday",
+        "Tuesday",
         "Wednesday",
         "Thursday",
         "Friday"
       ],
-      "opens": "11:30",
+      "opens": "12:00",
       "closes": "21:00"
     },
     {
@@ -74,11 +75,22 @@
     <meta name="description" content="秋日義式餐館位於台中西區，提供義大利麵、燉飯、香煎雞腿、手作布丁與溫暖的用餐體驗。適合朋友聚餐、家庭用餐與台中西區義式餐廳搜尋。" />
     <meta property="og:title" content="秋日義式餐館｜台中西區義大利麵">
     <meta property="og:description" content="白醬義大利麵、燉飯、香煎雞腿與手作布丁">
-    <meta property="og:image"
-        content="https://ciourih-website.vercel.app/images/5D2219E9-5BB4-48B1-BF4F-B276B3F5A2C41111.PNG">
+    <meta property="og:image" content="https://ciourih-website.vercel.app/images/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
     <meta property="og:url" content="https://ciourih-website.vercel.app/">
     <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="秋日義式餐館｜台中西區義大利麵">
+    <meta name="twitter:description" content="白醬義大利麵、燉飯、香煎雞腿與手作布丁">
+    <meta name="twitter:image" content="https://ciourih-website.vercel.app/images/og.jpg">
+    <link rel="canonical" href="https://ciourih-website.vercel.app/">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
+    <link rel="preload" as="image" href="./images/hero.webp" fetchpriority="high">
     <link rel="stylesheet" href="style.css">
 
 </head>
@@ -89,7 +101,7 @@
         <div class="container nav">
             <div class="logo">
 
-                <img src="./images/CIOU-RIH確定版正方形20250403_画板 1.png" alt="秋日義式餐館 Logo">
+                <img src="./images/logo.webp" alt="秋日義式餐館 Logo" width="256" height="256">
 
                 <div class="logo-text">
 
@@ -193,7 +205,7 @@
                 <p class="section-subtitle">第一次來可以從這幾道開始，最能吃到秋日的風格。</p>
                 <div class="menu-list">
                     <div class="menu-item">
-                        <img src="./images/1525B170-0E0F-4A20-BB05-6CB9DBA747AC1.PNG">
+                        <img src="./images/1525B170-0E0F-4A20-BB05-6CB9DBA747AC1.webp" alt="蒜香鮮蝦蛤蠣" width="1024" height="1024" loading="lazy">
                         <div>
                             <h3>蒜香鮮蝦蛤蠣</h3>
                             <p>鮮蝦與蛤蠣的鮮味留在麵裡，蒜香提味，簡單卻很耐吃</p>
@@ -203,7 +215,7 @@
 
                     <div class="menu-item">
 
-                        <img src="./images/0E3306FA-F3D0-4307-8CBF-181D2E86716E.JPG">
+                        <img src="./images/0E3306FA-F3D0-4307-8CBF-181D2E86716E.webp" alt="檸香明太子鮭魚" width="1024" height="1024" loading="lazy">
 
                         <div class="menu-content">
 
@@ -220,7 +232,7 @@
                     </div>
 
                     <div class="menu-item">
-                        <img src="./images/紅酒燉牛臉頰肉.PNG">
+                        <img src="./images/紅酒燉牛臉頰肉.webp" alt="紅酒燉牛臉頰" width="1024" height="1024" loading="lazy">
                         <div>
                             <h3>紅酒燉牛臉頰</h3>
                             <p>以紅酒與香料慢火燉煮數小時，牛臉頰柔軟入味，帶著濃郁肉香與膠質口感。</p>
@@ -229,7 +241,7 @@
                     </div>
                     <div class="menu-item">
 
-                        <img src="./images/手做布丁1.png" alt="秋日手作布丁">
+                        <img src="./images/手做布丁1.webp" alt="秋日手作布丁" width="1024" height="1024" loading="lazy">
 
                         <div class="menu-content">
 
@@ -260,9 +272,8 @@
                     <div>
                         <p><strong>地址：</strong>台中市西區大進街318號</p>
                         <p><strong>營業時間：</strong></p>
-                        <p>週一至週五：11:30–15:00｜17:00–21:00</p>
+                        <p>週一至週五：12:00–21:00</p>
                         <p>週六至週日：11:30–21:00</p>
-                        <p><strong>公休日：</strong>週二，實際以 Google 商家公告為準</p>
                         <p><strong>訂位方式：</strong>0966 860 681、LINE 或 Instagram</p>
                         <div class="visit-buttons">
                             <a class="btn btn-primary" href="https://maps.google.com/?q=秋日義式餐館 台中市西區大進街318號"
@@ -272,6 +283,7 @@
                             <a class="btn btn-secondary" href="tel:0966860681">
                                 電話訂位
                             </a>
+                            <a class="btn" data-line-friend hidden>加入 LINE 好友</a>
                         </div>
                     </div>
                 </div>
@@ -287,19 +299,22 @@
         </section>
 
         <footer>
-            <div class="container">© 秋日義式餐館 Ciourih Restaurant</div>
+            <div class="container footer-bar">
+                <div>© 秋日義式餐館 Ciourih Restaurant</div>
+                <a class="footer-line" data-line-friend hidden>加入 LINE 好友</a>
+            </div>
         </footer>
         <div class="mobile-fixed-bar">
 
             <a href="https://maps.google.com/?q=秋日義式餐館 台中市西區大進街318號" target="_blank">
-                <img src="./images/google-maps.png" alt="導航" class="bottom-icon">
+                <img src="./images/google-maps.webp" alt="導航" class="bottom-icon" width="96" height="96" loading="lazy">
                 <span>導航</span>
 
             </a>
 
             <a href="https://reserve.oddle.me/zh_TW/ciourih/ticket/6197?rwg_token=AFd1xnGbMbToKs5NMiIkYSPIDo-bj6FbKokHEc7BWHtkaFq79x5VKME54D68tsjnz0LgnUcRisb2JHVDT_OEocsu3-zDNJikaNkBKA3QYH_zb3P_E_dlMxY%3D"
                 target="_blank">
-                <img src="./images/calendar.png" alt="線上訂位" class="bottom-icon">
+                <img src="./images/calendar.webp" alt="線上訂位" class="bottom-icon" width="96" height="96" loading="lazy">
 
                 <span>線上訂位</span>
 
@@ -307,7 +322,7 @@
 
             <a href="https://www.instagram.com/ciou.rih/" target="_blank">
 
-                <img src="./images/instagram.png" alt="Instagram" class="bottom-icon">
+                <img src="./images/instagram.webp" alt="Instagram" class="bottom-icon" width="96" height="96" loading="lazy">
                 <span>Instagram</span>
 
             </a>
@@ -348,6 +363,25 @@
         </div>
 
 
+        <script>
+            // 秋日 LINE 好友連結。店家提供網址後只改這一行；留空時「加入 LINE 好友」不會出現。
+            const LINE_FRIEND_URL = "";
+
+            (function () {
+                const url = LINE_FRIEND_URL.trim();
+                const ready = /^https?:\/\//.test(url);
+                document.querySelectorAll("[data-line-friend]").forEach((el) => {
+                    if (!ready) {
+                        el.hidden = true;
+                        return;
+                    }
+                    el.href = url;
+                    el.target = "_blank";
+                    el.rel = "noopener noreferrer";
+                    el.hidden = false;
+                });
+            })();
+        </script>
         <script>
             const menuButton = document.querySelector('.mobile-menu-button');
             const navLinks = document.querySelector('.nav-links');
