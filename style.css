@@ -510,6 +510,10 @@
             transition: .25s;
         }
 
+        .full-menu-item:not(:has(img)) {
+            grid-template-columns: 1fr auto;
+        }
+
         .full-menu-thumb {
             width: 140px;
             height: 140px;
