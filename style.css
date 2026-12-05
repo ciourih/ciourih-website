@@ -467,6 +467,23 @@
             color: #eadfce;
         }
 
+        .visit-note {
+            margin: 14px 0 16px;
+            padding: 12px 14px;
+            background: rgba(255, 248, 239, 0.08);
+            border-left: 3px solid #c89b63;
+            border-radius: 12px;
+        }
+
+        .info-box .visit-note p {
+            color: #fff8ef;
+            line-height: 1.7;
+        }
+
+        .info-box .visit-note p + p {
+            margin-top: 4px;
+        }
+
         footer {
             padding: 32px 0;
             background: #1f1711;
