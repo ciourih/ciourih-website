@@ -601,6 +601,11 @@
             object-fit: cover;
         }
 
+        .full-menu-thumb.photo-contain {
+            object-fit: contain;
+            background: #f3ebe0;
+        }
+
         .full-menu-item strong {
             font-size: 18px;
         }
