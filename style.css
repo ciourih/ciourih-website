@@ -1105,3 +1105,31 @@
             }
 
         }
+
+        .visit-address {
+            display: inline;
+            font-style: normal;
+        }
+
+        .visit-address a,
+        .info-box a[href^="tel:"] {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .footer-nap {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 4px 14px;
+            font-style: normal;
+            color: #efe0ca;
+        }
+
+        .footer-nap a {
+            color: #efe0ca;
+        }
+
+        .footer-bar > a {
+            color: #efe0ca;
+        }
