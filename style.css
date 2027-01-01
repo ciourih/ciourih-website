@@ -490,6 +490,23 @@
             border-radius: 12px;
         }
 
+        .closure-notice {
+            margin: 12px 0 14px;
+            padding: 12px 14px;
+            background: rgba(200, 155, 99, 0.18);
+            border: 1px solid rgba(200, 155, 99, 0.55);
+            border-radius: 12px;
+        }
+
+        .info-box .closure-notice p {
+            color: #fff8ef;
+            line-height: 1.6;
+        }
+
+        .info-box .closure-notice p + p {
+            margin-top: 4px;
+        }
+
         .info-box .visit-note p {
             color: #fff8ef;
             line-height: 1.7;
